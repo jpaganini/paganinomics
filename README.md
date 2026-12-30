@@ -1,0 +1,135 @@
+# Julian Paganini — personal website
+
+First iteration of an eight-section website: Welcome, Research, Publications, Software, Teaching, Science communication, Recommendations, and Blog. Next.js App Router + TypeScript, Markdown, typed JSON content, CSS Modules, npm. Source belongs in `/home/jpaganini/Personal_website`.
+
+## Run locally
+
+Use Node 24 (`nvm use` if nvm is installed), then:
+
+```sh
+npm ci
+npm run dev
+```
+
+Open http://127.0.0.1:3000. No credentials or external services are required locally. The initial site is a clearly marked working draft; real publications, projects, portrait, CV, and contact details have intentionally not been invented.
+
+```sh
+npm run check
+npm run build
+npm start
+# In a second terminal, against the running unpublished site:
+node scripts/smoke.mjs
+```
+
+## Update profile, CV, and images
+
+Edit `content/profile.json`. Enter the confirmed role, affiliation, biography, and contact details. `links` accepts objects such as `{ "label": "ORCID", "url": "https://orcid.org/YOUR-ID" }`; replace example IDs with actual links. Blank email, portrait, and CV fields hide those elements. No contact email is inferred from GitHub or Git configuration.
+
+Put a portrait in `public/images/portrait.jpg` and set `portrait` to `/images/portrait.jpg`. Use JPG, PNG, WebP, or AVIF. The abstract network remains when no portrait is supplied. Put the approved CV at `public/cv.pdf` and set `cv` to `/cv.pdf`. The build verifies supplied assets exist.
+
+## Add research, software, teaching, or outreach
+
+Edit the corresponding JSON array in `content/`. Science communication uses `communication.json`. An entry looks like:
+
+```json
+{
+  "id": "project-slug",
+  "title": "Actual project title",
+  "description": "The scientific question, contribution, and useful result.",
+  "role": "Your actual contribution",
+  "year": 2026,
+  "featured": true,
+  "links": [{ "label": "Code", "url": "https://github.com/OWNER/REPOSITORY" }]
+}
+```
+
+`id`, `title`, and `description` are required. role/year/featured/links are optional. IDs must be unique lowercase hyphenated slugs. Featured research/software titles are shown on the homepage. Empty collections receive intentional empty states.
+
+## Add publications
+
+Append actual records to `content/publications.json`:
+
+```json
+{
+  "id": "paper-slug",
+  "title": "Exact paper title",
+  "authors": "Exact author list",
+  "year": 2026,
+  "venue": "Journal or preprint server",
+  "status": "published",
+  "links": [{ "label": "Article", "url": "https://doi.org/ACTUAL-DOI" }]
+}
+```
+
+Use `preprint` or `published`. Required metadata is validated. The listing sorts newest year first, then title. The homepage shows the two most recent entries. Add Code and Data links when available. External links must be full http(s) URLs.
+
+## Add recommendations
+
+Use `content/recommendations.json`. Required fields: id, quote, name, role, affiliation, relationship, approved. Optional featured selects up to two homepage quotes.
+
+```json
+{
+  "id": "colleague-slug",
+  "quote": "Exact approved wording supplied by your colleague.",
+  "name": "Colleague name",
+  "role": "Role",
+  "affiliation": "Affiliation",
+  "relationship": "How you worked together",
+  "approved": false,
+  "featured": false
+}
+```
+
+Set approved to true only after permission to publish the quote and attribution. Unapproved recommendations do not render. Do not store sensitive private correspondence in these files.
+
+## Write blog posts
+
+Add `content/blog/a-descriptive-slug.md`:
+
+```markdown
+---
+title: Your actual title
+description: A short description for listings and search previews.
+date: '2026-12-30'
+tags: [Research, Notes]
+draft: true
+---
+
+## Your first heading
+
+Write Markdown here. Tables, fenced code blocks, images, and links are supported.
+```
+
+Quote dates in YAML. Explicitly set draft to false to publish. Draft posts are excluded from homepage, listing, sitemap, and direct article routes. Raw HTML is not accepted; rendered Markdown is sanitized. Put approved post images in public/images and reference them as `/images/filename.jpg`. The supplied welcome-draft.md is an unpublished writing template.
+
+## Git and GitHub
+
+Use a private `personal-website` repository under your personal GitHub account. If it does not exist yet, create it empty (no README/license/gitignore) while signed in as the owner. Then connect the local main branch:
+
+```sh
+git remote add origin https://github.com/jpaganini/personal-website.git
+git push -u origin main
+```
+
+Use an authenticated Git credential manager or SSH for pushes. Do not put access tokens in remote URLs, source files, command history, or documentation. Subsequent changes should use branches and pull requests.
+
+## Vercel preview and launch
+
+Import the private personal repository into your Vercel account; use the detected Next.js framework, Node 24, npm ci, and npm run build. main is production and other branches are previews. Keep the Git commit author linked to the Vercel account authorized to deploy. Private organization repositories have additional Hobby restrictions: use a personal-account repository.
+
+Environment variables:
+
+| Variable | Value |
+| --- | --- |
+| SITE_URL | Final public HTTPS origin with no trailing slash, e.g. your assigned Vercel project URL |
+| SITE_PUBLISHED | false for the first working draft; true after reviewing content for launch |
+
+The draft banner disappears and indexing becomes enabled only with SITE_PUBLISHED=true and SITE_URL set, except previews always stay noindex. Until launch, robots.txt discourages all crawling and the sitemap is empty. This is not access control; check Vercel preview protection separately. Source repository privacy does not restrict deployed site access.
+
+Review the preview on mobile and desktop, resolve or intentionally accept pending sections, configure environment variables, and merge the reviewed branch. Verify production, profile links, and CV after deployment. Connect a custom domain later if desired. No tracking scripts are included. The social sharing image is generated as a PNG by src/app/opengraph-image.tsx; public/social-card.svg is the editable vector source for future variants.
+
+## Maintenance and rollback
+
+Edit content → npm run check → npm run build → push feature branch → review preview → merge. GitHub Actions performs content validation, tests, type checking, and production build. To undo a published change, use git revert on its commit, review the resulting change, and push it; Vercel then redeploys main. Review dependencies periodically and commit the updated lockfile after checks pass.
+
+AGENTS.md defines coding-agent instructions. DESIGN.md records the visual system. See IMPLEMENTATION.md for the current handoff status and remaining account connections.
