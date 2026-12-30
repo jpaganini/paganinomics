@@ -115,6 +115,10 @@ Use an authenticated Git credential manager or SSH for pushes. Do not put access
 
 ## Vercel preview and launch
 
+Current hosted working draft: https://personal-website-paganinomics.vercel.app (Vercel Authentication may require sign-in). Project personal-website belongs to Paganinomics. The first deployment was uploaded directly from local Git commit fe0a7af; GitHub-based automatic deployment is not configured yet. Vercel assigned the first deployment to production by default, while the working-draft and noindex settings remain enabled.
+
+The local folder is linked through ignored .vercel/project.json. SITE_URL falls back to the generated VERCEL_URL on hosted builds, so draft canonical and social URLs use the correct host. Set SITE_URL explicitly for the final public domain at launch.
+
 Import the private personal repository into your Vercel account; use the detected Next.js framework, Node 24, npm ci, and npm run build. main is production and other branches are previews. Keep the Git commit author linked to the Vercel account authorized to deploy. Private organization repositories have additional Hobby restrictions: use a personal-account repository.
 
 Environment variables:

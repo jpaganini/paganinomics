@@ -18,11 +18,24 @@ Implemented on 30 December 2026 in `/home/jpaganini/Personal_website`.
 - Browser review: desktop homepage and navigation; 390px mobile homepage and Recommendations page; 320px homepage. No horizontal overflow observed at those widths. Mobile selection closes the menu, desktop More expands, and Escape closes the disclosure. No browser warnings or errors were reported during review.
 - npm installation audit reported zero known vulnerabilities at installation time.
 
-## Account connections still pending
+## Hosting and GitHub status
 
 The private GitHub repository has not been created or pushed. The GitHub connector can inspect the account but does not expose repository creation; the available browser opens GitHub at its sign-in page. No repository was accessible to the connector at jpaganini/personal-website. Sign in to GitHub or create an empty private personal-website repository, then follow README to connect and push.
 
-Vercel is not connected and no remote deployment has been created. Connect Vercel and import the repository, using the instructions in README. Do not describe the local URL as a public deployment.
+Vercel is connected. The local source was deployed directly through its authenticated API, so this deployment does not depend on a GitHub repository yet.
+
+- Hosted URL: https://personal-website-paganinomics.vercel.app
+- Immutable URL: https://personal-website-8rbqtzo2c-paganinomics.vercel.app
+- Team: Paganinomics (Hobby), team_AmmvETSxNtxxQz6Ny2gOWOtc
+- Project: personal-website, prj_r6J2i0rF336mNA7miJ4kuHIjWP2Y
+- Deployment: dpl_5GXdQqhWPSsW6zbiiv8VXWySjs6Z
+- Source commit: fe0a7af36ffd2bb909bbeba662da1c06ae4a4ef1
+- State: READY. Vercel build completed in 22 seconds with Node.js 24 and Next.js.
+- Target: production. Vercel assigns the first deployment of a new project to production even when target is omitted. This is still a working draft with SITE_PUBLISHED=false and Vercel Authentication protection enabled.
+- Authenticated requests to all eight hosted sections returned 200; the draft blog template and an unknown route returned 404. Working-draft banner, noindex metadata, hosted canonical URL, robots.txt crawl restriction, and draft exclusion from sitemap.xml were verified.
+- Error/fatal runtime log query for the preceding 15 minutes returned no matching records. No log drains or external monitoring are configured.
+
+The ignored .vercel/project.json links this local folder to the correct team and project. A GitHub remote and Git-based automatic deployments are still pending. Do not describe the protected deployment as publicly accessible; sign in with the owning Vercel account to review it.
 
 ## Content for the next iteration
 
