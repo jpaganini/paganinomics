@@ -20,7 +20,7 @@ Implemented on 30 December 2026 in `/home/jpaganini/Personal_website`.
 
 ## Hosting and GitHub status
 
-The private GitHub repository has not been created or pushed. The GitHub connector can inspect the account but does not expose repository creation; the available browser opens GitHub at its sign-in page. No repository was accessible to the connector at jpaganini/personal-website. Sign in to GitHub or create an empty private personal-website repository, then follow README to connect and push.
+GitHub remote origin is https://github.com/jpaganini/paganinomics.git. The repository is public, main tracks origin/main, and the complete local history has been pushed. Repository visibility was not changed.
 
 Vercel is connected. The local source was deployed directly through its authenticated API, so this deployment does not depend on a GitHub repository yet.
 
@@ -35,7 +35,7 @@ Vercel is connected. The local source was deployed directly through its authenti
 - Authenticated requests to all eight hosted sections returned 200; the draft blog template and an unknown route returned 404. Working-draft banner, noindex metadata, hosted canonical URL, robots.txt crawl restriction, and draft exclusion from sitemap.xml were verified.
 - Error/fatal runtime log query for the preceding 15 minutes returned no matching records. No log drains or external monitoring are configured.
 
-The ignored .vercel/project.json links this local folder to the correct team and project. A GitHub remote and Git-based automatic deployments are still pending. Do not describe the protected deployment as publicly accessible; sign in with the owning Vercel account to review it.
+The ignored .vercel/project.json links this local folder to the correct team and project. The GitHub remote is connected; Git-based automatic deployments in Vercel are still pending. Do not describe the protected deployment as publicly accessible; sign in with the owning Vercel account to review it.
 
 ## Content for the next iteration
 

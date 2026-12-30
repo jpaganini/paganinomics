@@ -2,7 +2,7 @@
 
 ## Purpose and audience
 
-Personal academic and professional website for Julian Paganini. Balance research credibility with software, collaboration, and teaching. English, modern academic design, private source repository, public website when launched.
+Personal academic and professional website for Julian Paganini. Balance research credibility with software, collaboration, and teaching. English, modern academic design, source repository jpaganini/paganinomics (currently public), public website when launched.
 
 ## Architecture
 
@@ -29,7 +29,7 @@ Before a handoff, run check and build, then smoke checks if preview/server acces
 
 ## Git and deployment
 
-Use small commits and feature branches for updates. main is the intended production branch. Review a Vercel branch preview before merging. Never change repository visibility or add paid services without instruction. Never commit credentials or local .env files. Use the user's configured commit identity; do not fabricate one.
+Remote origin is https://github.com/jpaganini/paganinomics.git and main tracks origin/main. Vercel Git integration is not yet configured; do not assume pushes deploy automatically. Use small commits and feature branches for updates. main is the intended production branch. Review a Vercel branch preview before merging. Never change repository visibility or add paid services without instruction. Never commit credentials or local .env files. Use the user's configured commit identity; do not fabricate one.
 
 Keep SITE_PUBLISHED=false until placeholders are resolved or intentionally accepted. Set SITE_URL to the final public HTTPS URL and SITE_PUBLISHED=true in Vercel for launch; VERCEL_ENV=preview always disables indexing. Private repository visibility does not protect deployed pages. No automatic social posts, messages, or outreach.
 

@@ -104,14 +104,18 @@ Quote dates in YAML. Explicitly set draft to false to publish. Draft posts are e
 
 ## Git and GitHub
 
-Use a private `personal-website` repository under your personal GitHub account. If it does not exist yet, create it empty (no README/license/gitignore) while signed in as the owner. Then connect the local main branch:
+The website is tracked in https://github.com/jpaganini/paganinomics. This repository is currently public. Local `origin` points to `https://github.com/jpaganini/paganinomics.git`, and `main` tracks `origin/main`. The complete local commit history has been pushed.
+
+For subsequent updates, create a feature branch, commit the changes, and push it for review:
 
 ```sh
-git remote add origin https://github.com/jpaganini/personal-website.git
-git push -u origin main
+git switch -c update-content
+git add <changed-files>
+git commit -m "Update website content"
+git push -u origin update-content
 ```
 
-Use an authenticated Git credential manager or SSH for pushes. Do not put access tokens in remote URLs, source files, command history, or documentation. Subsequent changes should use branches and pull requests.
+Use the existing authenticated Git setup for pushes. Do not put access tokens in remote URLs, source files, command history, or documentation. Keep repository visibility unchanged unless explicitly requested.
 
 ## Vercel preview and launch
 
@@ -119,7 +123,7 @@ Current hosted working draft: https://personal-website-paganinomics.vercel.app (
 
 The local folder is linked through ignored .vercel/project.json. SITE_URL falls back to the generated VERCEL_URL on hosted builds, so draft canonical and social URLs use the correct host. Set SITE_URL explicitly for the final public domain at launch.
 
-Import the private personal repository into your Vercel account; use the detected Next.js framework, Node 24, npm ci, and npm run build. main is production and other branches are previews. Keep the Git commit author linked to the Vercel account authorized to deploy. Private organization repositories have additional Hobby restrictions: use a personal-account repository.
+To enable automatic deployments, connect jpaganini/paganinomics to the existing personal-website project in Vercel. Preserve its Node 24, npm ci, and npm run build settings. main is the intended production branch; feature branches should create previews. Keep the Git commit author linked to the Vercel account authorized to deploy. This Git integration is not configured yet.
 
 Environment variables:
 
@@ -134,6 +138,6 @@ Review the preview on mobile and desktop, resolve or intentionally accept pendin
 
 ## Maintenance and rollback
 
-Edit content → npm run check → npm run build → push feature branch → review preview → merge. GitHub Actions performs content validation, tests, type checking, and production build. To undo a published change, use git revert on its commit, review the resulting change, and push it; Vercel then redeploys main. Review dependencies periodically and commit the updated lockfile after checks pass.
+Edit content → npm run check → npm run build → push feature branch → review preview → merge. GitHub Actions performs content validation, tests, type checking, and production build. To undo a published change, use git revert on its commit, review the resulting change, and push it. Once Git integration is configured, Vercel will redeploy main automatically; until then, deploy the reviewed commit explicitly. Review dependencies periodically and commit the updated lockfile after checks pass.
 
 AGENTS.md defines coding-agent instructions. DESIGN.md records the visual system. See IMPLEMENTATION.md for the current handoff status and remaining account connections.
