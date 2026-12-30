@@ -3,11 +3,60 @@
   "initials": "JP",
   "discipline": "Bioinformatics",
   "introduction": "Biology, explored through data & code.",
-  "bio": "A space for research, useful software, and the exchange of ideas. Explore the work, follow the questions, and join the conversation.",
-  "role": "",
-  "affiliation": "",
-  "portrait": "",
+  "bio": "I use bacterial genomes, machine learning and open-source software to understand how pathogens spread and how antibiotic resistance moves between bacteria. I also teach genomics and build tools that help others explore their own data.",
+  "role": "Postdoctoral Researcher",
+  "affiliation": "Institute for Risk Assessment Sciences · Utrecht University",
+  "portrait": "/images/julian-paganini.jpeg",
   "cv": "",
-  "email": "",
-  "links": []
+  "email": "paganini.bioinformatics@gmail.com",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/jpaganini",
+      "icon": "code"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0003-1414-8105",
+      "icon": "paper"
+    }
+  ],
+  "background": [
+    {
+      "title": "Postdoctoral research",
+      "detail": "Utrecht University · Institute for Risk Assessment Sciences · 2023–present"
+    },
+    {
+      "title": "PhD in Life Sciences",
+      "detail": "UMC Utrecht · Medical Microbiology · 2020–2023"
+    },
+    {
+      "title": "BSc & MSc in Biotechnology",
+      "detail": "National University of Rosario, Argentina · 2007–2017"
+    }
+  ],
+  "skills": [
+    {
+      "title": "Code & reproducibility",
+      "detail": "Python, R, Bash, Snakemake, PyPI and Singularity"
+    },
+    {
+      "title": "Machine learning",
+      "detail": "Random Forest, XGBoost, SVM, neural networks and graph neural networks"
+    },
+    {
+      "title": "Bacterial genomics",
+      "detail": "Quality control, assembly, annotation, variant calling, phylogenetics and pangenomics"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Best Oral Presentation",
+      "detail": "PhD Retreat, Utrecht University (2021) · Koepel Conference, UMC Utrecht (2022)"
+    },
+    {
+      "title": "Best Poster",
+      "detail": "ESCMID IMMEM XIII, Bath (2022) · UBC Symposium, Utrecht (2024)"
+    }
+  ]
 }

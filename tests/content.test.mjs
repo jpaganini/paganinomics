@@ -114,3 +114,37 @@ test("Markdown supports tables and code but drops unsafe HTML and link protocols
   assert(!output.includes("<script>"));
   assert(!output.includes('href="javascript:'));
 });
+
+test("publication video slots accept empty and real YouTube videos, reject unsafe or unrelated targets", () => {
+  for (const videoUrl of [
+    "",
+    "https://youtu.be/-ZfMuRfHl_k",
+    "https://www.youtube.com/watch?v=SXwsH4n4v4I",
+  ])
+    validateCollection("publications", [{ ...publication, videoUrl }]);
+  for (const videoUrl of [
+    "javascript:alert(1)",
+    "https://youtube.com.evil.example/watch?v=SXwsH4n4v4I",
+    "https://example.com",
+    "https://www.youtube.com/",
+    "https://youtu.be/missing",
+    "http://youtu.be/-ZfMuRfHl_k",
+  ])
+    assert.throws(
+      () => validateCollection("publications", [{ ...publication, videoUrl }]),
+      /videoUrl/,
+    );
+});
+test("software logos must stay within the local asset directory", () => {
+  const item = { id: "tool", title: "Tool", description: "A tool" };
+  validateCollection("software", [{ ...item, logo: "/images/tool.png" }]);
+  for (const logo of [
+    "https://example.com/logo.png",
+    "/images/../secret.png",
+    "/images/a.svg?x=1",
+  ])
+    assert.throws(
+      () => validateCollection("software", [{ ...item, logo }]),
+      /logo/,
+    );
+});

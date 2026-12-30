@@ -141,3 +141,9 @@ Review the preview on mobile and desktop, resolve or intentionally accept pendin
 Edit content → npm run check → npm run build → push feature branch → review preview → merge. GitHub Actions performs content validation, tests, type checking, and production build. To undo a published change, use git revert on its commit, review the resulting change, and push it. Vercel then redeploys main automatically. Review dependencies periodically and commit the updated lockfile after checks pass.
 
 AGENTS.md defines coding-agent instructions. DESIGN.md records the visual system. See IMPLEMENTATION.md for the current handoff status and remaining account connections.
+
+## CV-backed content and paper videos
+
+The 2026 CV supplies profile, education, skills, teaching, talks and awards. Publication summaries were written after reading the linked journal articles, including results/discussion and their limitations. `content/publications.json` stores `summary`, optional `authorNote`/`note`, and `videoUrl`. Leave `videoUrl` as an empty string until Julian supplies a real video. The page shows a non-clickable Coming soon label; a valid HTTPS YouTube watch or youtu.be URL renders Watch my explanation on YouTube. The two CV poster videos are separate science-communication entries.
+
+Resource links accept `icon: "paper" | "code" | "video"`. Software entries may provide a local `logo` path. Existing gplasCC and maGeneLearn logos were retrieved from their repositories; plasmidCC uses a generic code symbol. Profile `background`, `skills` and `awards` arrays contain `{title, detail}` records. The supplied portrait is displayed through a circular CSS crop at `object-position: 70% 91%`, with a 1.55× visual zoom, preserving the original image. The full CV, phone number and referees' contact information are not published as assets. See `CONTENT_SOURCES.md` for sources and bibliographic corrections.

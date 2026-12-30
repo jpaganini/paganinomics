@@ -1,1 +1,45 @@
-[]
+[
+  {
+    "id": "plasmids-resistance",
+    "title": "Following antibiotic resistance",
+    "description": "I study the plasmids and other mobile DNA that allow resistance genes to move between bacteria, and develop software to recover these elements from genome sequencing data.",
+    "featured": true,
+    "links": [
+      {
+        "label": "gplasCC study",
+        "url": "https://doi.org/10.1093/nargab/lqag028",
+        "icon": "paper"
+      }
+    ]
+  },
+  {
+    "id": "genomics-machine-learning",
+    "title": "Learning from pathogen genomes",
+    "description": "I use machine learning and bacterial population genomics to explore disease severity and the likely sources of foodborne infections, with attention to interpretable models and realistic validation.",
+    "featured": true,
+    "links": [
+      {
+        "label": "Clinical outcome study",
+        "url": "https://doi.org/10.1099/mgen.0.001591",
+        "icon": "paper"
+      },
+      {
+        "label": "Listeria source attribution",
+        "url": "https://doi.org/10.1016/j.ijfoodmicro.2024.110953",
+        "icon": "paper"
+      }
+    ]
+  },
+  {
+    "id": "pangenome-representations",
+    "title": "Choosing useful genome representations",
+    "description": "I compare ways of representing bacterial genetic diversity, including pangenome graphs, to understand how software choices and assembly quality affect the biological conclusions.",
+    "links": [
+      {
+        "label": "Pangenome graph benchmark",
+        "url": "https://doi.org/10.1016/j.ygeno.2026.111309",
+        "icon": "paper"
+      }
+    ]
+  }
+]

@@ -14,11 +14,16 @@ import teachingData from "../../content/teaching.json";
 import communicationData from "../../content/communication.json";
 import recommendationData from "../../content/recommendations.json";
 
-export type Link = { label: string; url: string };
+export type Link = {
+  label: string;
+  url: string;
+  icon?: "paper" | "code" | "video";
+};
 export type Entry = {
   id: string;
   title: string;
   description: string;
+  logo?: string;
   role?: string;
   year?: number;
   links?: Link[];
@@ -28,6 +33,10 @@ export type Publication = {
   id: string;
   title: string;
   authors: string;
+  authorNote?: string;
+  summary?: string;
+  videoUrl?: string;
+  note?: string;
   year: number;
   venue: string;
   status: "published" | "preprint";
@@ -52,7 +61,11 @@ export type Post = {
   tags: string[];
   html?: string;
 };
+type ProfileDetail = { title: string; detail: string };
 export type Profile = {
+  background?: ProfileDetail[];
+  skills?: ProfileDetail[];
+  awards?: ProfileDetail[];
   name: string;
   initials: string;
   discipline: string;

@@ -1,1 +1,213 @@
-[]
+[
+  {
+    "id": "pangenome-graphs",
+    "title": "Exploring differences across pangenome-graph representations using Escherichia coli O157:H7 as a model",
+    "authors": "Peilin Liu; Kaixin Hu; Lapo Mughini-Gras; Aldert L. Zomer; Michael S.M. Brouwer; Timothy J. Dallman; Julian A. Paganini",
+    "year": 2026,
+    "venue": "Genomics",
+    "status": "published",
+    "summary": "The same bacterial genomes can produce very different maps, depending on the software you use. We compared seven ways of building pangenome graphs with E. coli O157:H7. Both the choice of tool and gaps in genome assemblies changed the picture, and graph-building did not reliably repair tricky toxin-gene regions. The takeaway: choose the map to suit the question, and check the quality of the genomes going into it.",
+    "videoUrl": "",
+    "links": [
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.1016/j.ygeno.2026.111309",
+        "icon": "paper"
+      }
+    ]
+  },
+  {
+    "id": "gplascc",
+    "title": "gplasCC: classification and recovery of plasmids from short-read sequencing data for any bacterial species",
+    "authors": "Julian A Paganini; Jesse J Kerkvliet; Oscar Jordan; Gijs Teunis; Nienke L Plantinga; Rodrigo Meneses; Rob J L Willems; Sergio Arredondo-Alonso; Anita C Schürch",
+    "year": 2026,
+    "venue": "NAR Genomics and Bioinformatics",
+    "status": "published",
+    "summary": "Bacteria can pass around small packages of DNA called plasmids, often carrying antibiotic-resistance genes. We developed gplasCC and plasmidCC to help piece these packages together from short DNA reads across many bacterial species. Tests on more than 100 species showed the value of combining DNA classification with assembly-graph clues, while also showing that performance depends on the species and the reference data.",
+    "videoUrl": "",
+    "links": [
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.1093/nargab/lqag028",
+        "icon": "paper"
+      },
+      {
+        "label": "gplasCC code",
+        "url": "https://gitlab.com/mmb-umcu/gplasCC",
+        "icon": "code"
+      },
+      {
+        "label": "plasmidCC code",
+        "url": "https://gitlab.com/mmb-umcu/plasmidCC",
+        "icon": "code"
+      }
+    ],
+    "authorNote": "Julian A. Paganini and Jesse J. Kerkvliet contributed equally."
+  },
+  {
+    "id": "stec-explainable-ml",
+    "title": "Predicting clinical outcome of Escherichia coli O157:H7 infections using explainable machine learning",
+    "authors": "Julian A. Paganini; Suniya Khatun; Sean McAteer; Lauren Cowley; David R. Greig; David L. Gally; Claire Jenkins; Timothy J. Dallman",
+    "year": 2025,
+    "venue": "Microbial Genomics",
+    "status": "published",
+    "summary": "Why do some E. coli O157:H7 infections become much more serious than others? We used machine learning on 1,030 bacterial genomes to look for clues and made the models explain which DNA features mattered. They picked up signals beyond familiar toxin genes, but struggled with the rarest severe outcome. These are promising research tools, and need testing in other populations before wider use.",
+    "videoUrl": "",
+    "links": [
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.1099/mgen.0.001591",
+        "icon": "paper"
+      }
+    ],
+    "authorNote": "Julian A. Paganini and Suniya Khatun contributed equally."
+  },
+  {
+    "id": "sdd-pangenome",
+    "title": "Impact of selective digestive decontamination on the pangenome composition of ESBL-E. coli",
+    "authors": "Julian A Paganini; Anita C Schürch; Jelle Scharringa; Marc J M Bonten; Rob J L Willems; Nienke L Plantinga; on behalf of the R-GNOSIS ICU study group",
+    "year": 2026,
+    "venue": "Journal of Antimicrobial Chemotherapy",
+    "status": "published",
+    "summary": "Can preventive antibiotics in intensive care change the E. coli that patients carry? We compared 129 bacterial genomes from patients with and without selective digestive decontamination. The overall gene and plasmid collections looked similar, but a gene linked to tobramycin resistance was more common in the treated group. That makes this a useful signal to keep monitoring, rather than evidence of a wholesale genomic shift.",
+    "videoUrl": "",
+    "links": [
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.1093/jac/dkag223",
+        "icon": "paper"
+      }
+    ]
+  },
+  {
+    "id": "listeria-source-attribution",
+    "title": "Source attribution of Listeria monocytogenes in the Netherlands",
+    "authors": "Lapo Mughini-Gras; Julian A. Paganini; Ruoshui Guo; Claudia E. Coipan; Ingrid H.M. Friesema; Angela H.A.M. van Hoek; Maaike van den Beld; Sjoerd Kuiling; Indra Bergval; Bart Wullings; Menno van der Voort; Eelco Franz; Timothy J. Dallman",
+    "year": 2025,
+    "venue": "International Journal of Food Microbiology",
+    "status": "published",
+    "summary": "Where might the Listeria behind human infections be coming from? We combined bacterial DNA comparisons with food-exposure questionnaires in the Netherlands. The model pointed mainly to cattle-associated sources, followed by chicken and seafood, with steak tartare and smoked salmon appearing in the exposure analysis. These are estimates of likely sources, including production environments, rather than proof of what caused each individual infection.",
+    "videoUrl": "",
+    "links": [
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.1016/j.ijfoodmicro.2024.110953",
+        "icon": "paper"
+      }
+    ],
+    "note": "First published online in October 2024; journal issue dated 2025."
+  },
+  {
+    "id": "incq1-hospital",
+    "title": "Dissemination of IncQ1 Plasmids Harboring NTEKPC-IId in a Brazilian Hospital",
+    "authors": "Camila Maria dos Santos Boralli; Julian Andres Paganini; Rodrigo Silva Meneses; Camila Pacheco Silveira Martins da Mata; Edna Marilea Meireles Leite; Anita C. Schürch; Fernanda L. Paganelli; Rob J. L. Willems; Ilana L. B. C. Camargo",
+    "year": 2025,
+    "venue": "Microorganisms",
+    "status": "published",
+    "summary": "Tiny plasmids can help antibiotic resistance travel a long way. In bacteria collected from a Brazilian hospital, we found related IncQ1 plasmids carrying a carbapenem-resistance gene across several bacterial species. Lab experiments showed that these plasmids could hitch a ride with other plasmids to move between bacteria. Tracking these small DNA passengers adds another piece to the picture of resistance spreading in hospitals.",
+    "videoUrl": "",
+    "links": [
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.3390/microorganisms13010180",
+        "icon": "paper"
+      }
+    ]
+  },
+  {
+    "id": "plasmidec-gplas2",
+    "title": "PlasmidEC and gplas2: an optimized short-read approach to predict and reconstruct antibiotic resistance plasmids in Escherichia coli",
+    "authors": "Julian A. Paganini; Jesse J. Kerkvliet; Lisa Vader; Nienke L. Plantinga; Rodrigo Meneses; Jukka Corander; Rob J. L. Willems; Sergio Arredondo-Alonso; Anita C. Schürch",
+    "year": 2024,
+    "venue": "Microbial Genomics",
+    "status": "published",
+    "summary": "Rebuilding plasmids from short DNA fragments is like solving several mixed-up jigsaw puzzles. We combined plasmidEC, which identifies likely plasmid pieces, with gplas2, which groups them using their connections and sequencing coverage. In our E. coli tests, the combination recovered resistance-carrying plasmids more completely than the comparison method. It offers a useful option when long-read sequencing is unavailable, though difficult plasmids still remain.",
+    "videoUrl": "",
+    "links": [
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.1099/mgen.0.001193",
+        "icon": "paper"
+      },
+      {
+        "label": "plasmidEC code",
+        "url": "https://gitlab.com/mmb-umcu/plasmidEC",
+        "icon": "code"
+      },
+      {
+        "label": "gplas2 code",
+        "url": "https://gitlab.com/mmb-umcu/gplas2",
+        "icon": "code"
+      }
+    ]
+  },
+  {
+    "id": "klebsiella-outbreak",
+    "title": "Characterization of blaKPC-2 and blaNDM-1 Plasmids of a K. pneumoniae ST11 Outbreak Clone",
+    "authors": "Camila Maria dos Santos Boralli; Julian Andres Paganini; Rodrigo Silva Meneses; Camila Pacheco Silveira Martins da Mata; Edna Marilea Meireles Leite; Anita C. Schürch; Fernanda L. Paganelli; Rob J. L. Willems; Ilana Lopes Baratella Cunha Camargo",
+    "year": 2023,
+    "venue": "Antibiotics",
+    "status": "published",
+    "summary": "We looked closely at Klebsiella pneumoniae from a hospital outbreak in Brazil that carried two major carbapenem-resistance genes. Genome sequencing placed the genes on different plasmids, and lab experiments showed that the KPC-carrying plasmid could move into E. coli. The work connects the outbreak strain with the mobile DNA it carries, helping explain how resistance can spread beyond one bacterial strain.",
+    "videoUrl": "",
+    "links": [
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.3390/antibiotics12050926",
+        "icon": "paper"
+      }
+    ]
+  },
+  {
+    "id": "recovering-ecoli-plasmids",
+    "title": "Recovering Escherichia coli Plasmids in the Absence of Long-Read Sequencing Data",
+    "authors": "Julian A. Paganini; Nienke L. Plantinga; Sergio Arredondo-Alonso; Rob J. L. Willems; Anita C. Schürch",
+    "year": 2021,
+    "venue": "Microorganisms",
+    "status": "published",
+    "summary": "How much can we trust software that rebuilds plasmids from short DNA reads? We reviewed 25 tools and tested six reconstruction tools on E. coli, paying special attention to antibiotic-resistance plasmids. Different tools had different strengths, but many resistance plasmids could not be fully recovered by any of them. The study helps researchers choose tools and recognise where predictions need extra checking.",
+    "videoUrl": "",
+    "links": [
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.3390/microorganisms9081613",
+        "icon": "paper"
+      }
+    ]
+  },
+  {
+    "id": "acinetobacter-adaptation",
+    "title": "Acquisition of plasmids conferring carbapenem and aminoglycoside resistance and loss of surface-exposed macromolecule structures as strategies for the adaptation of Acinetobacter baumannii CC104O/CC15P strains to the clinical setting",
+    "authors": "María M. Cameranesi; Julian Paganini; Adriana S. Limansky; Jorgelina Moran-Barrio; Suzana P. Salcedo; Alejandro M. Viale; Guillermo D. Repizo",
+    "year": 2020,
+    "venue": "Microbial Genomics",
+    "status": "published",
+    "summary": "Closely related hospital bacteria can still behave quite differently. We compared three Acinetobacter baumannii strains from Argentinean hospitals and found changes involving resistance plasmids, mobile DNA and genes for surface structures. One strain also caused more harm in an insect infection model. Together, the results show several ways these bacteria can adapt to hospital conditions, beyond simply picking up another resistance gene.",
+    "videoUrl": "",
+    "links": [
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.1099/mgen.0.000360",
+        "icon": "paper"
+      }
+    ],
+    "authorNote": "María M. Cameranesi and Julian Paganini contributed equally."
+  },
+  {
+    "id": "streptomyces-fatty-acids",
+    "title": "Identification of FadAB Complexes Involved in Fatty Acid β-Oxidation in Streptomyces coelicolor and Construction of a Triacylglycerol Overproducing strain",
+    "authors": "Simón Menendez-Bravo; Julián Paganini; Claudio Avignone-Rossa; Hugo Gramajo; Ana Arabolaza",
+    "year": 2017,
+    "venue": "Frontiers in Microbiology",
+    "status": "published",
+    "summary": "Some bacteria store oil-like fats that could be useful for making renewable chemicals. We identified three sets of genes that help Streptomyces coelicolor break down fatty acids. By disrupting selected genes, we obtained a strain that stored 4.3 times as much fat as the unmodified strain under the same conditions. The work links basic metabolism to a possible route for improving microbial oil production.",
+    "videoUrl": "",
+    "links": [
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.3389/fmicb.2017.01428",
+        "icon": "paper"
+      }
+    ]
+  }
+]

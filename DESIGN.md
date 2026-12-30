@@ -13,3 +13,5 @@ Modern academic, with an editorial rhythm. The homepage balances a large, compac
 - No animations beyond subtle hover feedback; respect prefers-reduced-motion. No status dots or invented numerical metrics.
 
 CSS variables live in src/app/globals.css. Homepage composition uses page.module.css; header behavior and styling are isolated in Header.tsx and Header.module.css. Generic page components share global styles.
+
+The welcome hero now uses the supplied portrait in a circular crop, with a bottom-biased focal point to reduce sky and keep the face and upper body visible. Existing repository logos identify software where available; otherwise use a generic code symbol. Small inline SVG icons distinguish articles, code and videos, always alongside readable link text. Paper summaries use a quiet blue inset panel and a separate video slot; unavailable videos are text, never dummy links.

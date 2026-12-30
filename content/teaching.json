@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "public-health-genomics",
+    "title": "Public Health Genomics of Foodborne Pathogens",
+    "description": "MSc Advanced One Health · Utrecht University",
+    "role": "Lecturer",
+    "year": 2025
+  },
+  {
+    "id": "ngs-outbreak",
+    "title": "NGS for Outbreak Investigation",
+    "description": "MSc Advanced Veterinary Public Health · Utrecht University",
+    "role": "Lecturer",
+    "year": 2025
+  },
+  {
+    "id": "bacterial-genomics",
+    "title": "Bacterial Genomics",
+    "description": "BSc Molecular Basis of Bacterial Infections · Utrecht University · 2020, 2021 and 2022",
+    "role": "Lecturer"
+  },
+  {
+    "id": "command-line-genomics",
+    "title": "Command Line for Genomics",
+    "description": "MSc Microbial Genomics · Utrecht University · 2020–2024",
+    "role": "Lecturer"
+  },
+  {
+    "id": "instructor-training",
+    "title": "Training & supervision skills",
+    "description": "Instructor Training with Data Carpentries and Supervising MSc Students at Utrecht University. Additional technical training covers statistical modelling, machine learning, deep learning, epidemiology and Python for genomics."
+  }
+]

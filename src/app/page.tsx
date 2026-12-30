@@ -60,14 +60,17 @@ export default async function Home() {
         </div>
         <div className={styles.heroArt}>
           {profile.portrait ? (
-            <Image
-              src={profile.portrait}
-              alt={profile.name}
-              width={620}
-              height={430}
-              priority
-              className={styles.portrait}
-            />
+            <div className={styles.portraitFrame}>
+              <Image
+                src={profile.portrait}
+                alt={profile.name}
+                width={1530}
+                height={2040}
+                sizes="(max-width: 700px) 85vw, 460px"
+                priority
+                className={styles.portrait}
+              />
+            </div>
           ) : (
             <Network />
           )}
@@ -96,6 +99,47 @@ export default async function Home() {
           <span>Open science</span>
         </div>
       </div>
+      <section
+        className="container section-space"
+        aria-labelledby="background-title"
+      >
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow">A little background</p>
+            <h2 id="background-title">
+              From biotechnology to bacterial genomes.
+            </h2>
+          </div>
+        </div>
+        <div className="background-grid">
+          <div>
+            <h3>Education & research</h3>
+            {profile.background?.map((item) => (
+              <div className="background-item" key={item.title}>
+                <h4>{item.title}</h4>
+                <p>{item.detail}</p>
+              </div>
+            ))}
+          </div>
+          <div>
+            <h3>Tools of the trade</h3>
+            {profile.skills?.map((item) => (
+              <div className="background-item" key={item.title}>
+                <h4>{item.title}</h4>
+                <p>{item.detail}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="awards">
+          <h3>Recognition for sharing science</h3>
+          {profile.awards?.map((item) => (
+            <p key={item.title}>
+              <strong>{item.title}</strong> · {item.detail}
+            </p>
+          ))}
+        </div>
+      </section>
       <section
         className={`container section-space ${styles.work}`}
         aria-labelledby="work-title"
@@ -298,6 +342,7 @@ export default async function Home() {
             Get in touch
           </a>
         )}
+        <ResourceLinks links={profile.links} />
         {profile.cv && (
           <a className="button secondary" href={profile.cv} download>
             Download CV

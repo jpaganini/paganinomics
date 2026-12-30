@@ -83,11 +83,23 @@
   color: var(--blue);
   font-size: 2rem;
 }
+.portraitFrame {
+  width: min(100%, 460px);
+  aspect-ratio: 1;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 6px solid white;
+  box-shadow: 0 8px 30px #172d4710;
+}
 .portrait {
+  display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: cover;
-  border-radius: 45% 45% 6px 6px;
+  object-position: 70% 91%;
+  transform: scale(1.55);
+  transform-origin: 62% 60%;
 }
 .topicStrip {
   border-top: 1px solid var(--line);

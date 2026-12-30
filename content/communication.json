@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "salmonella-poster",
+    "title": "Source Attribution of Salmonella Typhimurium Using Machine Learning",
+    "description": "Recorded poster presentation · IMMEM XIV · Porto, Portugal · October 2025",
+    "year": 2025,
+    "links": [
+      {
+        "label": "Watch the poster presentation",
+        "url": "https://youtu.be/-ZfMuRfHl_k",
+        "icon": "video"
+      }
+    ]
+  },
+  {
+    "id": "dutch-salmonella",
+    "title": "The Population Structure of Dutch Salmonella Typhimurium: insights within a global framework",
+    "description": "Oral presentation · I3S · Saint-Malo, France · June 2025",
+    "year": 2025
+  },
+  {
+    "id": "stec-asm",
+    "title": "Predicting Clinical Outcome of STEC Infections Using Explainable Machine Learning",
+    "description": "Oral presentation · ASM-NGS · Washington, D.C., United States · October 2024",
+    "year": 2024
+  },
+  {
+    "id": "pangenome-asm",
+    "title": "Comparing Pan-genome Graph Methods for Their Applications to Food-borne Pathogens",
+    "description": "Poster presentation · ASM-NGS · Washington, D.C., United States · October 2024",
+    "year": 2024
+  },
+  {
+    "id": "arg-plasmid-poster",
+    "title": "Improving ARG-plasmid Reconstruction in Escherichia coli",
+    "description": "Recorded poster presentation · IMMEM · 2022",
+    "year": 2022,
+    "links": [
+      {
+        "label": "Watch the poster presentation",
+        "url": "https://youtu.be/SXwsH4n4v4I",
+        "icon": "video"
+      }
+    ]
+  },
+  {
+    "id": "uba-amr",
+    "title": "New Methods for the Surveillance of AMR Plasmids",
+    "description": "Invited talk · Introduction to WGS of Pathogens · University of Buenos Aires · 2022",
+    "year": 2022
+  },
+  {
+    "id": "ictp-plasmids",
+    "title": "An Optimised Approach to Reconstruct E. coli Plasmids",
+    "description": "Invited talk · Workshop on plasmids as key vehicles for AMR spread · ICTP, Trieste · 2022",
+    "year": 2022
+  }
+]

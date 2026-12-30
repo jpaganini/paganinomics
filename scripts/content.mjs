@@ -46,6 +46,11 @@ function links(items, field) {
   for (const [i, item] of items.entries()) {
     text(item.label, `${field}[${i}].label`);
     validateUrl(item.url, `${field}[${i}].url`);
+    if (item.icon !== undefined)
+      assert(
+        ["paper", "code", "video"].includes(item.icon),
+        `${field}[${i}].icon is unsupported`,
+      );
   }
 }
 export function validateCollection(name, items) {
@@ -84,6 +89,28 @@ export function validateCollection(name, items) {
       text(item.title, `${field}.title`);
       links(item.links, `${field}.links`);
       if (name === "publications") {
+        optionalText(item.summary, `${field}.summary`);
+        optionalText(item.authorNote, `${field}.authorNote`);
+        optionalText(item.note, `${field}.note`);
+        optionalText(item.videoUrl, `${field}.videoUrl`);
+        if (item.videoUrl) {
+          validateUrl(item.videoUrl, `${field}.videoUrl`);
+          const video = new URL(item.videoUrl);
+          assert(
+            video.protocol === "https:" &&
+              ["youtube.com", "www.youtube.com", "youtu.be"].includes(
+                video.hostname,
+              ),
+            `${field}.videoUrl must be an HTTPS YouTube URL`,
+          );
+          assert(
+            video.hostname === "youtu.be"
+              ? /^\/[A-Za-z0-9_-]{11}$/.test(video.pathname)
+              : video.pathname === "/watch" &&
+                  /^[A-Za-z0-9_-]{11}$/.test(video.searchParams.get("v") ?? ""),
+            `${field}.videoUrl must identify a YouTube video`,
+          );
+        }
         text(item.authors, `${field}.authors`);
         text(item.venue, `${field}.venue`);
         assert(
@@ -97,6 +124,12 @@ export function validateCollection(name, items) {
       } else {
         text(item.description, `${field}.description`);
         optionalText(item.role, `${field}.role`);
+        optionalText(item.logo, `${field}.logo`);
+        if (item.logo)
+          assert(
+            /^\/images\/[a-z0-9-]+\.(png|jpe?g|webp|svg)$/.test(item.logo),
+            `${field}.logo must be a local image path`,
+          );
         if (item.year !== undefined)
           assert(
             Number.isInteger(item.year) &&
@@ -148,6 +181,14 @@ export async function validateContent(root) {
       "profile.email must be a valid email address",
     );
   links(profile.links, "profile.links");
+  for (const key of ["background", "skills", "awards"])
+    if (profile[key] !== undefined) {
+      assert(Array.isArray(profile[key]), `profile.${key} must be an array`);
+      for (const item of profile[key]) {
+        text(item.title, `profile.${key}.title`);
+        text(item.detail, `profile.${key}.detail`);
+      }
+    }
   for (const key of ["portrait", "cv"])
     if (profile[key]) {
       const value = profile[key];
@@ -166,13 +207,20 @@ export async function validateContent(root) {
       );
       await fs.access(path.join(root, "public", value.slice(1)));
     }
-  for (const name of collections)
+  for (const name of collections) {
+    const items = JSON.parse(
+      await fs.readFile(path.join(root, "content", `${name}.json`), "utf8"),
+    );
+    for (const item of items)
+      if (item.logo)
+        await fs.access(path.join(root, "public", item.logo.slice(1)));
     validateCollection(
       name,
       JSON.parse(
         await fs.readFile(path.join(root, "content", `${name}.json`), "utf8"),
       ),
     );
+  }
   const directory = path.join(root, "content/blog");
   let published = 0;
   for (const name of await fs.readdir(directory))

@@ -521,3 +521,123 @@ a {
     animation: none !important;
   }
 }
+
+/* CV-backed profile and publication resources */
+.resource-icon {
+  width: 1.15em;
+  height: 1.15em;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+.resource-links a,
+.paper-video a,
+.paper-video > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.resource-links {
+  flex-wrap: wrap;
+}
+.software-logo {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 100px;
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: 1.5rem;
+}
+.software-symbol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 16px;
+  background: #edf3fb;
+  color: var(--blue);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+.paper-summary {
+  max-width: 72ch;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+  background: #f4f7fb;
+  border-left: 3px solid #bed0e8;
+  border-radius: 0 6px 6px 0;
+}
+.paper-summary h3 {
+  font-size: 0.9rem;
+  margin: 0 0 0.6rem;
+  color: var(--blue);
+  font-weight: 600;
+}
+.paper-summary p {
+  margin: 0;
+  line-height: 1.85;
+}
+.publication-note {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.paper-video {
+  margin-top: 1.15rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.paper-video > span {
+  flex-wrap: wrap;
+}
+.background-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+}
+.background-grid h3,
+.awards h3 {
+  font-size: 1.1rem;
+  font-weight: 550;
+}
+.background-item {
+  border-left: 2px solid var(--line);
+  padding-left: 1.2rem;
+  margin: 1.5rem 0;
+}
+.background-item h4 {
+  font-size: 1rem;
+  margin: 0 0 0.4rem;
+  font-weight: 550;
+}
+.background-item p,
+.awards p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin: 0;
+}
+.awards {
+  border-top: 1px solid var(--line);
+  margin-top: 2rem;
+  padding-top: 1rem;
+}
+.awards p + p {
+  margin-top: 0.75rem;
+}
+.contact .resource-links {
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+.publication h2 {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  .background-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .paper-summary {
+    padding: 1rem;
+  }
+}

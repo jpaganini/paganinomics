@@ -1,1 +1,55 @@
-[]
+[
+  {
+    "id": "gplascc",
+    "title": "gplasCC",
+    "description": "Reconstruct individual plasmids from short-read bacterial assemblies. Combines sequence composition, sequencing coverage and assembly-graph connections, with plasmidCC built in for the initial classification.",
+    "role": "Contributing developer",
+    "featured": true,
+    "logo": "/images/gplascc.png",
+    "links": [
+      {
+        "label": "Code & documentation",
+        "url": "https://gitlab.com/mmb-umcu/gplasCC",
+        "icon": "code"
+      },
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.1093/nargab/lqag028",
+        "icon": "paper"
+      }
+    ]
+  },
+  {
+    "id": "plasmidcc",
+    "title": "plasmidCC",
+    "description": "Work out whether assembled DNA fragments come from a plasmid or a chromosome. Uses Centrifuge databases, with species-specific options and a general database, and can supply predictions to gplasCC.",
+    "role": "Contributing developer",
+    "links": [
+      {
+        "label": "Code & documentation",
+        "url": "https://gitlab.com/mmb-umcu/plasmidCC",
+        "icon": "code"
+      },
+      {
+        "label": "Read the paper",
+        "url": "https://doi.org/10.1093/nargab/lqag028",
+        "icon": "paper"
+      }
+    ]
+  },
+  {
+    "id": "magenelearn",
+    "title": "maGeneLearn",
+    "description": "Train, evaluate and interpret machine-learning models on bacterial genomic features. Includes phylogeny-aware data splitting, feature selection, several classifiers and predictions on external datasets.",
+    "role": "Developer",
+    "featured": true,
+    "logo": "/images/magenelearn.png",
+    "links": [
+      {
+        "label": "Code & documentation",
+        "url": "https://github.com/jpaganini/magenelearn",
+        "icon": "code"
+      }
+    ]
+  }
+]
