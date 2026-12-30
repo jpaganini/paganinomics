@@ -90,7 +90,7 @@ Add `content/blog/a-descriptive-slug.md`:
 ---
 title: Your actual title
 description: A short description for listings and search previews.
-date: '2026-12-30'
+date: "2026-12-30"
 tags: [Research, Notes]
 draft: true
 ---
@@ -119,10 +119,10 @@ Import the private personal repository into your Vercel account; use the detecte
 
 Environment variables:
 
-| Variable | Value |
-| --- | --- |
-| SITE_URL | Final public HTTPS origin with no trailing slash, e.g. your assigned Vercel project URL |
-| SITE_PUBLISHED | false for the first working draft; true after reviewing content for launch |
+| Variable       | Value                                                                                   |
+| -------------- | --------------------------------------------------------------------------------------- |
+| SITE_URL       | Final public HTTPS origin with no trailing slash, e.g. your assigned Vercel project URL |
+| SITE_PUBLISHED | false for the first working draft; true after reviewing content for launch              |
 
 The draft banner disappears and indexing becomes enabled only with SITE_PUBLISHED=true and SITE_URL set, except previews always stay noindex. Until launch, robots.txt discourages all crawling and the sitemap is empty. This is not access control; check Vercel preview protection separately. Source repository privacy does not restrict deployed site access.
 
