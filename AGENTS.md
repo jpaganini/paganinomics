@@ -29,7 +29,7 @@ Before a handoff, run check and build, then smoke checks if preview/server acces
 
 ## Git and deployment
 
-Remote origin is https://github.com/jpaganini/paganinomics.git and main tracks origin/main. Vercel Git integration is not yet configured; do not assume pushes deploy automatically. Use small commits and feature branches for updates. main is the intended production branch. Review a Vercel branch preview before merging. Never change repository visibility or add paid services without instruction. Never commit credentials or local .env files. Use the user's configured commit identity; do not fabricate one.
+Remote origin is https://github.com/jpaganini/paganinomics.git and main tracks origin/main. Vercel project personal-website is linked to this repository. Pushes to main trigger production deployments; feature branches trigger preview deployments. Keep the existing deployment protection and SITE_PUBLISHED=false setting until launch is explicitly requested. Use small commits and feature branches for updates. main is the intended production branch. Review a Vercel branch preview before merging. Never change repository visibility or add paid services without instruction. Never commit credentials or local .env files. Use the user's configured commit identity; do not fabricate one.
 
 Keep SITE_PUBLISHED=false until placeholders are resolved or intentionally accepted. Set SITE_URL to the final public HTTPS URL and SITE_PUBLISHED=true in Vercel for launch; VERCEL_ENV=preview always disables indexing. Private repository visibility does not protect deployed pages. No automatic social posts, messages, or outreach.
 

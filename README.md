@@ -119,11 +119,11 @@ Use the existing authenticated Git setup for pushes. Do not put access tokens in
 
 ## Vercel preview and launch
 
-Current hosted working draft: https://personal-website-paganinomics.vercel.app (Vercel Authentication may require sign-in). Project personal-website belongs to Paganinomics. The first deployment was uploaded directly from local Git commit fe0a7af; GitHub-based automatic deployment is not configured yet. Vercel assigned the first deployment to production by default, while the working-draft and noindex settings remain enabled.
+Current hosted working draft: https://personal-website-paganinomics.vercel.app (Vercel Authentication may require sign-in). Project personal-website belongs to Paganinomics. The first deployment was uploaded directly from local Git commit fe0a7af; GitHub-based automatic deployment is configured for jpaganini/paganinomics. Vercel assigned the first deployment to production by default, while the working-draft and noindex settings remain enabled.
 
 The local folder is linked through ignored .vercel/project.json. SITE_URL falls back to the generated VERCEL_URL on hosted builds, so draft canonical and social URLs use the correct host. Set SITE_URL explicitly for the final public domain at launch.
 
-To enable automatic deployments, connect jpaganini/paganinomics to the existing personal-website project in Vercel. Preserve its Node 24, npm ci, and npm run build settings. main is the intended production branch; feature branches should create previews. Keep the Git commit author linked to the Vercel account authorized to deploy. This Git integration is not configured yet.
+The existing personal-website Vercel project is connected to jpaganini/paganinomics through the Vercel GitHub app, with access restricted to this repository. Pushes to main trigger production deployments at the existing website URLs; pushes to feature branches trigger preview deployments. Node 24, npm ci, and npm run build are configured. Keep the Git commit author linked to the Vercel account authorized to deploy. GitHub Actions runs the separate website checks; it is not configured as a required gate for Vercel deployment.
 
 Environment variables:
 
@@ -138,6 +138,6 @@ Review the preview on mobile and desktop, resolve or intentionally accept pendin
 
 ## Maintenance and rollback
 
-Edit content → npm run check → npm run build → push feature branch → review preview → merge. GitHub Actions performs content validation, tests, type checking, and production build. To undo a published change, use git revert on its commit, review the resulting change, and push it. Once Git integration is configured, Vercel will redeploy main automatically; until then, deploy the reviewed commit explicitly. Review dependencies periodically and commit the updated lockfile after checks pass.
+Edit content → npm run check → npm run build → push feature branch → review preview → merge. GitHub Actions performs content validation, tests, type checking, and production build. To undo a published change, use git revert on its commit, review the resulting change, and push it. Vercel then redeploys main automatically. Review dependencies periodically and commit the updated lockfile after checks pass.
 
 AGENTS.md defines coding-agent instructions. DESIGN.md records the visual system. See IMPLEMENTATION.md for the current handoff status and remaining account connections.

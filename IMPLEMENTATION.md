@@ -22,7 +22,7 @@ Implemented on 30 December 2026 in `/home/jpaganini/Personal_website`.
 
 GitHub remote origin is https://github.com/jpaganini/paganinomics.git. The repository is public, main tracks origin/main, and the complete local history has been pushed. Repository visibility was not changed.
 
-Vercel is connected. The local source was deployed directly through its authenticated API, so this deployment does not depend on a GitHub repository yet.
+Vercel is connected. The first deployment below was uploaded directly through the authenticated API. Subsequent deployments use the linked GitHub repository automatically.
 
 - Hosted URL: https://personal-website-paganinomics.vercel.app
 - Immutable URL: https://personal-website-8rbqtzo2c-paganinomics.vercel.app
@@ -35,7 +35,7 @@ Vercel is connected. The local source was deployed directly through its authenti
 - Authenticated requests to all eight hosted sections returned 200; the draft blog template and an unknown route returned 404. Working-draft banner, noindex metadata, hosted canonical URL, robots.txt crawl restriction, and draft exclusion from sitemap.xml were verified.
 - Error/fatal runtime log query for the preceding 15 minutes returned no matching records. No log drains or external monitoring are configured.
 
-The ignored .vercel/project.json links this local folder to the correct team and project. The GitHub remote is connected; Git-based automatic deployments in Vercel are still pending. Do not describe the protected deployment as publicly accessible; sign in with the owning Vercel account to review it.
+The ignored .vercel/project.json links this local folder to the correct team and project. The GitHub remote and Vercel Git integration are connected. The Vercel GitHub app has access to jpaganini/paganinomics only. Pushes to main trigger production deployments, and feature-branch pushes trigger preview deployments. Do not describe the protected deployment as publicly accessible; sign in with the owning Vercel account to review it.
 
 ## Content for the next iteration
 
