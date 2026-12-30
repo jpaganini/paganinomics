@@ -37,9 +37,11 @@ Vercel is connected. The first deployment below was uploaded directly through th
 
 The ignored .vercel/project.json links this local folder to the correct team and project. The GitHub remote and Vercel Git integration are connected. The Vercel GitHub app has access to jpaganini/paganinomics only. Pushes to main trigger production deployments, and feature-branch pushes trigger preview deployments. Do not describe the protected deployment as publicly accessible; sign in with the owning Vercel account to review it.
 
-## Content for the next iteration
+## CV content iteration
 
-The biography is neutral draft copy. Confirm the introduction, role, affiliation, research themes, projects, papers, teaching, and outreach. Add an approved portrait, CV PDF, email, and actual professional profile links. Gather recommendation wording and permission. The unpublished Markdown template is intentionally excluded from the site.
+The user-supplied 2026 CV now supplies the biography, role, affiliation, research themes, education, technical skills, 11 publications, three software projects, five teaching/training entries, seven communication entries and awards. Each paper has an original plain-language summary and an empty videoUrl ready for Julian’s future YouTube explanation. Existing poster videos stay separate from paper explanations. Two existing software logos and the supplied welcome portrait are included. The portrait uses a circular CSS crop with a visual zoom to reduce the sky. Journal metadata corrections and source links are recorded in CONTENT_SOURCES.md. The full CV PDF is not published because it includes phone and referee contacts. Recommendations still require supplied wording and consent; the unpublished blog template stays excluded.
+
+Verification: npm run check (12 tests and TypeScript), npm run build, route/draft smoke checks, desktop 1280px and mobile 390px browser checks passed. All 11 summaries/video slots rendered; portrait and two repository logos loaded. The local updated production build is served at http://127.0.0.1:3001 while its process runs.
 
 The website remains a clearly labeled working draft and noindex until SITE_URL and SITE_PUBLISHED are configured for launch. Review missing sections before changing that setting. Preview deployments remain noindex regardless of the launch switch.
 
